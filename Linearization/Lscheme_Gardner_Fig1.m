@@ -1,4 +1,4 @@
-%% L-scheme for homogeneous BVP with Grdner model
+%% L-scheme for homogeneous BVP with Gardner model
 
 tic
 clear all; close all; % clc;
