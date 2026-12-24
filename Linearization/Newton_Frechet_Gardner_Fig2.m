@@ -1,4 +1,4 @@
-%% Newton-Frechet method for inhomogeneous BVP with Grdner model
+%% Newton-Frechet method for inhomogeneous BVP with Gardner model
 
 tic
 clear all; close all; % clc;
