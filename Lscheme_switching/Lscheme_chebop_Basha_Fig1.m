@@ -1,4 +1,4 @@
-%% L-scheme/chebop switching solutions with Basha model for different (n,q) - [Basha, 1999, Fig1]  (Eqs. 16 and 18)
+%% L-scheme/chebop switching solutions with Basha model for different (n,q) - [Basha, 1999, Fig1]
 
 close all; clear all;  
 cheboppref.setDefaults('factory') 
