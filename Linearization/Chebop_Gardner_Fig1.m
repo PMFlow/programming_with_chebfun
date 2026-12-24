@@ -1,4 +1,4 @@
-%% 'chebop' implementation for homogeneous BVP with Grdner model
+%% 'chebop' implementation for homogeneous BVP with Gardner model
 tic
 clear all; close all; 
 cheboppref.setDefaults('plotting','off','display','iter','maxIter',500)
