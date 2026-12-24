@@ -1,4 +1,4 @@
-%% L-scheme/chebop switching for inhomogeneous BVP with Gardner model (Eqs. 16 and 17)
+%% L-scheme/chebop switching for inhomogeneous BVP with Gardner model
 
 tic
 clear all; close all;
