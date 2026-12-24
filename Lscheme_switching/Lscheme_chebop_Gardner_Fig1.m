@@ -1,4 +1,4 @@
-%% L-scheme/chebop switching for homogeneous BVP with Grdner model (Eqs. 16 and 17)
+%% L-scheme/chebop switching for homogeneous BVP with Grdner model
 
 tic
 clear all; close all;
