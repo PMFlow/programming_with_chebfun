@@ -1,4 +1,4 @@
-%% L-scheme for inhomogeneous BVP with Grdner model (Eqs. 16 and 17)
+%% L-scheme for inhomogeneous BVP with Grdner model
 
 
 tic
