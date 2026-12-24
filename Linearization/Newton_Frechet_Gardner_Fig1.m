@@ -1,4 +1,4 @@
-%% Newton-Frechet method for homogeneous BVP with Grdner model (Eqs. 16 and 17)
+%% Newton-Frechet method for homogeneous BVP with Grdner model
 
 tic
 clear all; close all;
