@@ -20,7 +20,7 @@ for i=1:4
     leg{i}=['h =',num2str(h)];
     [F]=step_h(x,h,q);                                        % piecewise constant water uptake
     phi = @(u) diff(u,2)-c*diff(u).*(diff(u)+1)+exp(c*u)*F/a; % ODE part of the nonlinear BVP
-    % u=chebfun(1.,D); u_init=u; u0=u;                      % Initial guess
+    % u=chebfun(1.,D); u_init=u; u0=u;                        % Initial guess
     u = x; u_init=u;  u0=u;                                   % Initial guess
     nrmv = 1; y = 0;                                          % Initialize variables
     corr=zeros(1,20); rez_v=zeros(1,20); rez_u=zeros(1,20); rez_uinit=zeros(1,20);
