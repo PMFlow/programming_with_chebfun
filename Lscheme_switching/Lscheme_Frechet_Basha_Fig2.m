@@ -1,4 +1,4 @@
-%% L-scheme/Frechet switching solutions with Basha model for inceeasing uptake depth h  (Eqs. 16 and 18)
+%% L-scheme/Frechet switching solutions with Basha model for inceeasing uptake depth h
 
 close all; clear all;
 cheboppref.setDefaults('factory') % default
