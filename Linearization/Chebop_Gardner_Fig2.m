@@ -1,4 +1,4 @@
-%% 'chebop' implementation for inhomogeneous BVP with Grdner model
+%% 'chebop' implementation for inhomogeneous BVP with Gardner model
 
 tic
 clear all; close all; 
